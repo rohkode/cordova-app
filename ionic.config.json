@@ -1,0 +1,7 @@
+{
+  "name": "ct-cordova",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
