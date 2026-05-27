@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ct-cordova</string>
+    <string name="title_activity_main">ct-cordova</string>
+    <string name="package_name">com.example.ctcordova</string>
+    <string name="custom_url_scheme">com.example.ctcordova</string>
+</resources>

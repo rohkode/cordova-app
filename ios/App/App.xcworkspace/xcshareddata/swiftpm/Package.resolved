@@ -1,0 +1,24 @@
+{
+  "originHash" : "422912c296884815f6ccfcd139ed0b21671089dd23c3413348dfb59665be54af",
+  "pins" : [
+    {
+      "identity" : "capacitor-swift-pm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ionic-team/capacitor-swift-pm.git",
+      "state" : {
+        "revision" : "992959f0467c781eb6a1637e69d87481238c3672",
+        "version" : "8.3.4"
+      }
+    },
+    {
+      "identity" : "clevertap-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/CleverTap/clevertap-ios-sdk.git",
+      "state" : {
+        "revision" : "3af43fc7e213b35d830f48023d9d2ae9fa958e84",
+        "version" : "7.7.0"
+      }
+    }
+  ],
+  "version" : 3
+}
